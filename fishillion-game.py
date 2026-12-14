@@ -2,7 +2,7 @@ import time
 
 ##fishillion, the game that isn't krillion and is very creative and unique
 
-print("welcome to the game that totally isn't krillion, fishillion")
+print("welcome to fishillion!")
 time.sleep(2)
 print("give an answer for the following questions, rarer answers score better!")
 time.sleep(2)
